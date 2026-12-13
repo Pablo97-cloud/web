@@ -34,3 +34,9 @@ Ejemplo: `docs: explica cómo clonar el repositorio`.
 - HTML con sangría de dos espacios.
 - CSS con una propiedad por línea.
 - Textos en español y con tildes correctas.
+
+## Pull requests
+
+Envía tu rama con `git push -u origin rama`,
+abre una pull request en GitHub y pide una
+revisión. Se fusiona cuando está aprobada.

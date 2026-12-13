@@ -29,8 +29,8 @@ git push alwaysdata main
 
 ## Clonar la web
 
-Clona el repositorio del servidor con
-`git clone ssh-pablogarcia.alwaysdata.net:repos/web.git`.
+Registra tu clave pública en GitHub y usa
+`git clone git@github.com:Pablo97-cloud/web.git`.
 
 ## Licencia
 
